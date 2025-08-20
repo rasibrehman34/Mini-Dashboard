@@ -1,0 +1,30 @@
+
+
+.colContainer{
+  /* width: 600px; */
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  margin: 10px auto ;
+}
+.colh2{
+  text-transform: capitalize;
+  font-size: 30px;
+}
+.colbtns{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+
+}
+
+.colbtn{
+  width: 100px;
+  height: 35px;
+  font-size: 18px;
+  font-weight: 500;
+}

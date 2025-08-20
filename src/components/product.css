@@ -1,0 +1,42 @@
+.productContainer{
+    display: flex;
+    justify-content: center;
+    border: 2px solid black;
+    margin: auto;
+    flex-wrap: wrap;
+    background-color: rgb(48, 48, 48);
+    width: 100%;
+}
+.prdh2{
+    text-align: center;
+}
+.prdCard{
+    height: 350px;
+    width: 300px;
+    margin: 40px 10px;
+    border: 2px solid rgb(42, 41, 41);
+    border-radius: 20px ;
+    background-color: rgb(81, 79, 79);
+    cursor: pointer;
+}
+.prdCard:hover{
+    background-color: rgb(64, 63, 63);
+}
+.prdImg{
+    width: 285px;
+    height: 200px;
+    display: flex;
+    margin: 6px auto;
+    border-radius: 20px;
+}
+.prdDetails{
+    margin-left:20px ;
+    margin-top: 20px;
+    color: white;
+    font-size: larger;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
